@@ -1,4 +1,4 @@
-package br.com.fiap.rm552857.boardgame.features.presentation.screens
+package br.com.fiap.rm552857.boardgame.features.boardgame.presentation.screens
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
