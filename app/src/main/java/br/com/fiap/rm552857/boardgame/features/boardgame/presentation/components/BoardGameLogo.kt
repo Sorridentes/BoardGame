@@ -13,6 +13,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.TextUnit
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import br.com.fiap.rm552857.boardgame.R
@@ -26,7 +27,7 @@ fun BoardGameLogo() {
     ) {
         Image(
             modifier = Modifier
-                .height(150.dp)
+                .height(80.dp)
                 .padding(16.dp),
             painter = painterResource(R.drawable.logo),
             contentDescription = "Logo do BoardGame"
@@ -35,12 +36,14 @@ fun BoardGameLogo() {
             "BOARD",
             color = Color(0xff0A425E),
             fontWeight = FontWeight.Bold,
-            fontSize = 30.sp
+            fontSize = 25.sp
         )
         Text(
             "GAMES",
-            color = Color(0xFFEBDC8B),
-            fontSize = 20.sp
+            color = Color(0xFF8D833E),
+            fontWeight = FontWeight.SemiBold,
+            fontSize = 12.sp,
+            letterSpacing = 4.sp
         )
     }
 }

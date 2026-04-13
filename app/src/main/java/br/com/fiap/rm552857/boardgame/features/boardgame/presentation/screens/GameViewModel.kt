@@ -9,7 +9,7 @@ import kotlinx.coroutines.launch
 class GameViewModel(
     private val repository: GameRepository
 ) : ViewModel() {
-    val game = repository.games
+    val games = repository.games
     fun addGame(name: String, description: String, img: Int) {
         viewModelScope.launch {
             repository.insert(Game(name = name, description = description, img = img))

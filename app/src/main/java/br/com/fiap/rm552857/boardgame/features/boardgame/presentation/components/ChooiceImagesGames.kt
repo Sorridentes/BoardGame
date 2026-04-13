@@ -42,7 +42,7 @@ fun ChooiceImagesGames(onClick: ((Int) -> Unit)? = null) {
     }
 }
 
-@Preview
+@Preview(showBackground = true)
 @Composable
 private fun ChooiceImagesGamesPreview () {
     BoardGameTheme {

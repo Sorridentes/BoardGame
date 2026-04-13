@@ -1,6 +1,7 @@
 package br.com.fiap.rm552857.boardgame.features.boardgame.presentation.components
 
 import androidx.compose.foundation.Image
+import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -32,9 +33,17 @@ fun ImageGameOption(
             .size(90.dp)
             .clickable(enabled = onClick != null) {
                 onClick?.invoke(image)
-            },
-        elevation = CardDefaults.cardElevation(defaultElevation = 4.dp),
-        colors = CardColors(Color.White, Color.White,Color.White, Color.White)
+            }
+            .border(width = 1.dp,
+                color = Color(0xFFD3D3D3),
+                shape = CircleShape),
+        elevation = CardDefaults.cardElevation(defaultElevation = 20.dp),
+        colors = CardColors(
+            Color.White,
+            Color.White,
+            Color.White,
+            Color.White
+        )
     ) {
         Column(
             modifier = Modifier.fillMaxSize(),
@@ -50,7 +59,7 @@ fun ImageGameOption(
     }
 }
 
-@Preview
+@Preview(showBackground = true)
 @Composable
 private fun ImageGameOptionPreview() {
     BoardGameTheme {
